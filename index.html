@@ -113,6 +113,39 @@ main{padding:6px 0 44px}
 .sec-head .divider i{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);display:block}
 .sec-sub{margin:8px auto 0;font-size:12.5px;color:var(--muted);max-width:420px;word-break:keep-all;text-wrap:balance}
 
+/* ---------- Language filter tabs ---------- */
+.lang-tabs{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:4px;
+  width:fit-content;max-width:100%;margin:14px auto 20px;padding:4px 5px;
+  background:linear-gradient(180deg, rgba(255,252,245,.92), rgba(246,239,224,.92));
+  border:1px solid var(--gold-line);border-radius:999px;
+  box-shadow:inset 0 1px 3px rgba(22,43,73,.08), 0 2px 8px rgba(22,43,73,.07);
+}
+.lang-tab{
+  -webkit-appearance:none;appearance:none;border:1px solid transparent;background:transparent;
+  display:inline-flex;align-items:center;gap:6px;
+  min-height:38px;padding:7px 15px;border-radius:999px;cursor:pointer;
+  font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.01em;line-height:1;
+  color:var(--navy-2);white-space:nowrap;
+  transition:background-color .16s ease,color .16s ease,box-shadow .16s ease,border-color .16s ease;
+}
+.lang-tab .flag{font-size:15px;line-height:1}
+.lang-tab:hover{background:rgba(180,138,62,.14);color:var(--navy)}
+.lang-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lang-tab[aria-selected="true"]{
+  color:#FFFDF7;background:linear-gradient(180deg,var(--navy-2) 0%,var(--navy) 100%);
+  border-color:var(--navy);
+  box-shadow:0 4px 10px rgba(22,43,73,.28), inset 0 0 0 1px rgba(201,165,92,.55);
+}
+.book[hidden],.lang-empty[hidden]{display:none}
+.book.lang-reveal{animation:langReveal .28s ease both}
+@keyframes langReveal{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.lang-empty{
+  margin:0;padding:26px 18px;text-align:center;border-radius:14px;
+  font-size:13px;line-height:1.65;color:var(--muted);word-break:keep-all;
+  background:rgba(255,252,245,.55);border:1px dashed var(--gold-line);
+}
+
 /* ---------- Featured book cards ---------- */
 .book-list{display:flex;flex-direction:column;gap:22px}
 .book{
@@ -253,6 +286,9 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
   .hero h1{font-size:40px}
   .sec-head h2{font-size:25px}
   .sec-head h2 .ko{font-size:17px;letter-spacing:.07em}
+  .lang-tabs{margin:12px auto 16px;padding:4px}
+  .lang-tab{min-height:36px;padding:6px 11px;font-size:12.5px;gap:5px}
+  .lang-tab .flag{font-size:14px}
   .book-feature{padding:18px 14px 16px}
   .book-row{padding:13px 12px 13px;gap:11px}
   .book-row .thumb{width:88px}
@@ -290,10 +326,13 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
       <p class="sec-sub">지금 만나보실 수 있는 나루컴퍼니의 책입니다. · Books by Naru Studio, available now on Amazon and Gumroad.</p>
     </div>
 
-    <div class="book-list">
+    <!-- Language filter tabs (built from NARU_LANGS in the script at the bottom) -->
+    <div class="lang-tabs" role="tablist" aria-label="언어별 도서 보기 · Browse Our Books by language" data-lang-tabs="featured-books"></div>
+
+    <div class="book-list" id="featured-books" role="tabpanel">
 
       <!-- Book 1 · Easy Hangul for Beginners -->
-      <article class="book book-feature">
+      <article class="book book-feature" data-lang="en">
         <div class="cover-wrap">
           <span class="badge">Language · 한국어 교재</span>
           <div class="cover-frame">
@@ -320,7 +359,7 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
       </article>
 
       <!-- Book 1 · Mongolian Edition — Easy Hangul Book 1 (Gumroad PDF) -->
-      <article class="book book-feature">
+      <article class="book book-feature" data-lang="mn">
         <div class="cover-wrap">
           <span class="badge">Language · 몽골어판</span>
           <div class="cover-frame">
@@ -347,6 +386,8 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
         </div>
       </article>
 
+      <p class="lang-empty" role="status" hidden></p>
+
     </div>
   </section>
 
@@ -359,10 +400,13 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
       <p class="sec-sub">곧 아마존에서 만나보실 수 있는 나루컴퍼니의 새 책입니다. · New books on the way to Amazon.</p>
     </div>
 
-    <div class="book-list">
+    <!-- Language filter tabs (built from NARU_LANGS in the script at the bottom) -->
+    <div class="lang-tabs" role="tablist" aria-label="언어별 도서 보기 · Browse Next Books by language" data-lang-tabs="coming-books"></div>
+
+    <div class="book-list" id="coming-books" role="tabpanel">
 
       <!-- Coming Soon 1 · Easy Hangul Book 2 -->
-      <article class="book book-row">
+      <article class="book book-row" data-lang="en">
         <div class="thumb">
           <img src="assets/book2-hangul2.jpg" alt="Easy Hangul Book 2: Everyday &amp; Travel Korean Phrases Workbook 표지" width="720" height="932" loading="lazy">
         </div>
@@ -383,6 +427,8 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
         </div>
       </article>
 
+      <p class="lang-empty" role="status" hidden></p>
+
     </div>
   </section>
 
@@ -396,6 +442,103 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
   <a class="search" href="https://www.amazon.com/s?k=HEEDU+KIM" target="_blank" rel="noopener">Find us on Amazon · 아마존에서 찾기</a>
   <div class="copy">© 2026 Naru Studio · 나루컴퍼니</div>
 </footer>
+
+<script>
+/* ---------- Language tabs (language filter) ----------
+   HOW TO ADD A NEW LANGUAGE (e.g. Japanese):
+     1) Add one line to NARU_LANGS below, e.g.
+          { code: 'ja', flag: '🇯🇵', label: '日本語', empty: '일본어 도서는 …' }
+     2) Put data-lang="ja" on each book <article>.
+   Every [data-lang-tabs] bar on the page builds its buttons from this list,
+   and any tab with no matching cards shows its `empty` message. */
+const NARU_LANGS = [
+  { code: 'all', flag: '',     label: 'All' },
+  { code: 'en',  flag: '🇺🇸', label: 'English', empty: '영어 도서는 아직 준비 중입니다. 곧 만나보실 수 있어요. · English titles are coming soon.' },
+  { code: 'mn',  flag: '🇲🇳', label: 'Монгол',  empty: '몽골어 도서는 아직 준비 중입니다. 곧 만나보실 수 있어요. · Mongolian titles are coming soon.' }
+];
+
+(function () {
+  document.querySelectorAll('[data-lang-tabs]').forEach(function (bar) {
+    var panel = document.getElementById(bar.dataset.langTabs);
+    if (!panel) return;
+    var cards = Array.prototype.slice.call(panel.querySelectorAll('[data-lang]'));
+    var empty = panel.querySelector('.lang-empty');
+    var tabs = [];
+
+    function select(code, focusTab) {
+      tabs.forEach(function (btn) {
+        var on = btn.dataset.lang === code;
+        btn.setAttribute('aria-selected', on ? 'true' : 'false');
+        btn.tabIndex = on ? 0 : -1;
+        if (on) {
+          panel.setAttribute('aria-labelledby', btn.id);
+          if (focusTab) btn.focus();
+        }
+      });
+      var shown = 0;
+      cards.forEach(function (card) {
+        var show = code === 'all' || card.dataset.lang === code;
+        card.hidden = !show;
+        card.classList.remove('lang-reveal');
+        if (show) {
+          void card.offsetWidth;
+          card.classList.add('lang-reveal');
+          shown++;
+        }
+      });
+      if (empty) {
+        var def = NARU_LANGS.filter(function (l) { return l.code === code; })[0] || {};
+        if (!shown) {
+          empty.textContent = def.empty || ((def.flag ? def.flag + ' ' : '') + (def.label || code) + ' 도서는 아직 준비 중입니다. · Titles in this language are coming soon.');
+          empty.hidden = false;
+        } else {
+          empty.hidden = true;
+        }
+      }
+    }
+
+    NARU_LANGS.forEach(function (lang) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'lang-tab';
+      btn.id = bar.dataset.langTabs + '-tab-' + lang.code;
+      btn.dataset.lang = lang.code;
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-controls', panel.id);
+      btn.setAttribute('aria-selected', 'false');
+      btn.tabIndex = -1;
+      if (lang.flag) {
+        var flag = document.createElement('span');
+        flag.className = 'flag';
+        flag.setAttribute('aria-hidden', 'true');
+        flag.textContent = lang.flag;
+        btn.appendChild(flag);
+      }
+      var lbl = document.createElement('span');
+      lbl.textContent = lang.label;
+      btn.appendChild(lbl);
+      btn.addEventListener('click', function () { select(lang.code, false); });
+      bar.appendChild(btn);
+      tabs.push(btn);
+    });
+
+    bar.addEventListener('keydown', function (e) {
+      var i = tabs.indexOf(document.activeElement);
+      if (i < 0) return;
+      var next = null;
+      if (e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = tabs.length - 1;
+      if (next === null) return;
+      e.preventDefault();
+      select(tabs[next].dataset.lang, true);
+    });
+
+    select('all', false);
+  });
+})();
+</script>
 
 </body>
 </html>
