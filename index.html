@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#162B49">
 <title>Naru Studio · 나루컴퍼니 — Korean Language &amp; K-Culture Books</title>
-<meta name="description" content="Naru Studio (나루컴퍼니) 공식 도서 모아보기 — Easy Hangul for Beginners (Amazon), Easy Hangul Mongolian Edition (Gumroad PDF: Book 1, Kids 1–2, Teens), Easy Hangul Book 2. Korean Language Books by Naru Studio.">
+<meta name="description" content="Naru Studio (나루컴퍼니) 공식 도서 모아보기 — Easy Hangul for Beginners 1–5 (Gumroad PDF · Amazon), Korean: The Precision Prompt Language for the AI Era, Easy Hangul Mongolian Edition (Book 1, Kids 1–2, Teens). 10 Korean Language Books by Naru Studio.">
 <meta property="og:title" content="Naru Studio · 나루컴퍼니 — Korean Language &amp; K-Culture Books">
 <meta property="og:description" content="Korean Language Books by Naru Studio — on Amazon and Gumroad.">
 <meta property="og:type" content="website">
@@ -188,8 +188,11 @@ main{padding:6px 0 44px}
   font-size:11.5px;font-weight:600;color:var(--navy);background:rgba(180,138,62,.12);
   border:1px solid rgba(180,138,62,.35);padding:4px 10px;border-radius:999px;letter-spacing:.01em;
 }
-.price-row{display:flex;align-items:baseline;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--gold-line)}
+.price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--gold-line)}
 .price{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--navy);line-height:1}
+.price-pair{display:inline-flex;align-items:baseline;gap:8px;white-space:nowrap}
+.price-pair + .price-pair{margin-left:8px}
+.price-alt{font-size:20px;color:var(--navy-2);font-weight:600}
 .format{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .cta-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
 .btn{
@@ -210,6 +213,7 @@ main{padding:6px 0 44px}
   box-shadow:0 5px 12px rgba(22,43,73,.22);
 }
 .btn-ghost .ico{width:15px;height:15px;fill:var(--gold-2);flex:0 0 auto}
+.btn-ghost .arrow{font-size:17px;line-height:1;transform:translateY(-1px);color:var(--gold-2)}
 .btn-ghost small{font-weight:600;font-size:11px;color:var(--gold-soft);letter-spacing:.04em}
 
 /* ---------- Coming soon cards ---------- */
@@ -323,7 +327,7 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
       <div class="sec-kicker">Featured · 대표 도서</div>
       <h2 id="featured-title">Our Books <span class="amp">·</span> <span class="ko">책</span></h2>
       <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
-      <p class="sec-sub">지금 만나보실 수 있는 나루컴퍼니의 책입니다. · Books by Naru Studio, available now on Amazon and Gumroad.</p>
+      <p class="sec-sub">지금 만나보실 수 있는 나루컴퍼니의 책입니다. · Books by Naru Studio — PDF e-books on Gumroad and paperbacks on Amazon.</p>
     </div>
 
     <!-- Language filter tabs (built from NARU_LANGS in the script at the bottom) -->
@@ -349,11 +353,152 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
             <li>Free native audio · 무료 원어민 발음</li>
           </ul>
           <div class="price-row">
-            <span class="price">$9.99</span>
-            <span class="format">Paperback · 페이퍼백</span>
+            <span class="price-pair"><span class="price">$6.99</span><span class="format">PDF · Gumroad</span></span>
+            <span class="price-pair"><span class="price price-alt">$9.99</span><span class="format">Paperback · Amazon</span></span>
           </div>
           <div class="cta-row">
-            <a class="btn btn-gold" href="https://www.amazon.com/dp/B0HX8CDG49" target="_blank" rel="noopener">Buy on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-gold" href="https://narucompany.gumroad.com/l/easy-hangul-book-1" target="_blank" rel="noopener">Buy on Gumroad <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HX8CDG49" target="_blank" rel="noopener">Buy on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 2 · Easy Hangul Book 2 (Gumroad PDF) -->
+      <article class="book book-feature" data-lang="en">
+        <div class="cover-wrap">
+          <span class="badge">Language · 한국어 교재</span>
+          <div class="cover-frame">
+            <img class="cover" src="assets/book2-hangul2.jpg" alt="Easy Hangul Book 2: Everyday &amp; Travel Korean Phrases 표지" width="720" height="932" loading="lazy">
+          </div>
+        </div>
+        <div class="book-body">
+          <h3>Easy Hangul Book 2</h3>
+          <p class="subtitle">Everyday &amp; Travel Korean Phrases</p>
+          <p class="subtitle-ko">일상과 여행에서 바로 쓰는 72개 한국어 표현 워크북</p>
+          <p class="desc">72 everyday Korean phrases in 6 chapters — greetings, airport, restaurant, shopping, hotel and daily chat — with Romanized pronunciation, culture tips, guided tracing, dialogues, mini quizzes, and free native audio by QR code.</p>
+          <ul class="facts">
+            <li>72 pages · 8.5 × 11 in</li>
+            <li>PDF e-book · PDF 전자책</li>
+            <li>72 free audio tracks · QR</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">$6.99</span>
+            <span class="format">PDF e-book · Gumroad</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://narucompany.gumroad.com/l/easy-hangul-book-2" target="_blank" rel="noopener">Buy on Gumroad <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 3 · Easy Hangul Book 3 (Gumroad PDF) -->
+      <article class="book book-feature" data-lang="en">
+        <div class="cover-wrap">
+          <span class="badge">Language · 한국어 교재</span>
+          <div class="cover-frame">
+            <img class="cover" src="assets/book3-hangul3.jpg" alt="Easy Hangul Book 3: Korean for Foodies &amp; Cafés 표지" width="720" height="932" loading="lazy">
+          </div>
+        </div>
+        <div class="book-body">
+          <h3>Easy Hangul Book 3</h3>
+          <p class="subtitle">Korean for Foodies &amp; Cafés</p>
+          <p class="subtitle-ko">식당·카페·길거리 음식·시장에서 쓰는 72개 한국어 표현 워크북</p>
+          <p class="desc">72 Korean phrases for restaurants, cafés, street food and markets — ordering, spice control, allergies, banchan, takeout and paying — with pronunciation, culture tips, guided tracing, dialogues, mini quizzes, and 72 free native audio tracks via QR codes.</p>
+          <ul class="facts">
+            <li>72 pages · 8.5 × 11 in</li>
+            <li>PDF e-book · PDF 전자책</li>
+            <li>72 free audio tracks · QR</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">$6.99</span>
+            <span class="format">PDF e-book · Gumroad</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://narucompany.gumroad.com/l/easy-hangul-book-3" target="_blank" rel="noopener">Buy on Gumroad <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 4 · Easy Hangul Book 4 (Gumroad PDF) -->
+      <article class="book book-feature" data-lang="en">
+        <div class="cover-wrap">
+          <span class="badge">Language · 한국어 교재</span>
+          <div class="cover-frame">
+            <img class="cover" src="assets/book4-hangul4.jpg" alt="Easy Hangul Book 4: Easy Korean Sentence Building 표지" width="720" height="932" loading="lazy">
+          </div>
+        </div>
+        <div class="book-body">
+          <h3>Easy Hangul Book 4</h3>
+          <p class="subtitle">Easy Korean Sentence Building</p>
+          <p class="subtitle-ko">어순·조사·시제·공손한 부탁까지, 72개 문장 패턴으로 배우는 한국어 문장 만들기</p>
+          <p class="desc">72 Korean sentence patterns in 6 chapters — word order, particles, past tense, future plans and polite requests — with grammar tips, dialogues, guided tracing, mini quizzes, and 72 free native audio tracks via QR codes.</p>
+          <ul class="facts">
+            <li>72 pages · 8.5 × 11 in</li>
+            <li>PDF e-book · PDF 전자책</li>
+            <li>72 free audio tracks · QR</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">$6.99</span>
+            <span class="format">PDF e-book · Gumroad</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://narucompany.gumroad.com/l/easy-hangul-book-4" target="_blank" rel="noopener">Buy on Gumroad <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 5 · Easy Hangul Book 5 (Gumroad PDF) -->
+      <article class="book book-feature" data-lang="en">
+        <div class="cover-wrap">
+          <span class="badge">Language · 한국어 교재</span>
+          <div class="cover-frame">
+            <img class="cover" src="assets/book5-hangul5.jpg" alt="Easy Hangul Book 5: Korean for K-Drama &amp; K-Pop Fans 표지" width="720" height="932" loading="lazy">
+          </div>
+        </div>
+        <div class="book-body">
+          <h3>Easy Hangul Book 5</h3>
+          <p class="subtitle">Korean for K-Drama &amp; K-Pop Fans</p>
+          <p class="subtitle-ko">K-드라마·K-팝 팬을 위한 72개 한국어 표현 — 드라마 명대사·리액션·반말·콘서트·치맥·팬레터</p>
+          <p class="desc">72 K-drama &amp; K-pop expressions in 6 chapters — drama lines, reactions, banmal, concerts, chimaek and fan letters — with culture tips, guided tracing, dialogues, mini quizzes, and 72 free native audio tracks via QR codes.</p>
+          <ul class="facts">
+            <li>72 pages · 8.5 × 11 in</li>
+            <li>PDF e-book · PDF 전자책</li>
+            <li>72 free audio tracks · QR</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">$6.99</span>
+            <span class="format">PDF e-book · Gumroad</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://narucompany.gumroad.com/l/easy-hangul-book-5" target="_blank" rel="noopener">Buy on Gumroad <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Korean: The Precision Prompt Language for the AI Era (Gumroad PDF) -->
+      <article class="book book-feature" data-lang="en">
+        <div class="cover-wrap">
+          <span class="badge">AI × 한국어 · Prompting</span>
+          <div class="cover-frame">
+            <img class="cover" src="assets/ai-prompt-korean.jpg" alt="Korean: The Precision Prompt Language for the AI Era 표지" width="720" height="932" loading="lazy">
+          </div>
+        </div>
+        <div class="book-body">
+          <h3>Korean: The Precision Prompt Language for the AI Era</h3>
+          <p class="subtitle">Prompt AI with the precision of Korean</p>
+          <p class="subtitle-ko">AI 시대의 정밀한 프롬프트 언어, 한국어 — 원리 4가지 · 뉘앙스 단어 80 · 바로 쓰는 프롬프트 40</p>
+          <p class="desc">Why AI loves Korean — a combinatorial script, 10 spectra of 80 high-resolution nuance words, five endings that set the AI's persona, and eight particles that anchor each instruction — then 40 complete, paste-ready prompts for image, video, text, business and study, plus 170 free native audio tracks via QR codes.</p>
+          <ul class="facts">
+            <li>96 pages · 8.5 × 11 in</li>
+            <li>PDF e-book · PDF 전자책</li>
+            <li>170 free audio tracks · QR</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">$8.99</span>
+            <span class="format">PDF e-book · Gumroad</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://narucompany.gumroad.com/l/korean-ai-prompt-language" target="_blank" rel="noopener">Buy on Gumroad <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
       </article>
@@ -481,7 +626,7 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
       <div class="sec-kicker">Coming Soon · 출간 예정</div>
       <h2 id="coming-title">Next Books <span class="amp">·</span> <span class="ko">다음 책</span></h2>
       <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
-      <p class="sec-sub">곧 아마존에서 만나보실 수 있는 나루컴퍼니의 새 책입니다. · New books on the way to Amazon.</p>
+      <p class="sec-sub">곧 만나보실 수 있는 나루컴퍼니의 새 책입니다. · New books on the way to Amazon and Gumroad.</p>
     </div>
 
     <!-- Language filter tabs (built from NARU_LANGS in the script at the bottom) -->
@@ -489,25 +634,183 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
 
     <div class="book-list" id="coming-books" role="tabpanel">
 
-      <!-- Coming Soon 1 · Easy Hangul Book 2 -->
+      <!-- Coming Soon · Korean Vocabulary 100-Day Challenge — Book 1 -->
       <article class="book book-row" data-lang="en">
         <div class="thumb">
-          <img src="assets/book2-hangul2.jpg" alt="Easy Hangul Book 2: Everyday &amp; Travel Korean Phrases Workbook 표지" width="720" height="932" loading="lazy">
+          <img src="assets/soon-vocab1.jpg" alt="Korean Vocabulary 100-Day Challenge — Book 1: Beginner 표지" width="720" height="932" loading="lazy">
         </div>
         <div class="body">
-          <div class="soon-line">
-            <span class="badge badge-soon">Coming Soon on Amazon</span>
-            <span class="soon-date">12/28 예정</span>
-          </div>
-          <h3>Easy Hangul Book 2</h3>
-          <p class="subtitle">Everyday &amp; Travel Korean Phrases Workbook</p>
-          <p class="subtitle-ko">여행과 일상에서 바로 쓰는 72개 한국어 표현 워크북</p>
-          <p class="desc">72 everyday Korean phrases for the airport, restaurants, shopping, hotels and daily chat — Romanized pronunciation, culture tips, tracing practice, dialogues, mini quizzes, and free native audio by QR code.</p>
-          <div class="meta">
-            <span class="price">$9.99</span>
-            <span class="format">72 pages · Paperback</span>
-          </div>
-          <p class="cover-note">표지 그림 · 경복궁 경회루 (Gyeonghoeru Pavilion, Gyeongbokgung Palace)</p>
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Korean Vocabulary 100-Day Challenge — Book 1</h3>
+          <p class="subtitle">Beginner · 500 Essential Korean Words</p>
+          <p class="subtitle-ko">하루 5단어, 100일 완성 — 초급 한국어 단어 500</p>
+          <p class="desc">A 100-day vocabulary challenge for beginners: 5 new Korean words a day for 100 days (500 words across 10 themes), with 10 review quizzes, an answer key, a progress tracker, a certificate and 100 free native audio tracks via QR codes.</p>
+          <ul class="facts"><li>126 pages · 8.5 × 11 in</li><li>100 free audio tracks · QR</li><li>Cover · 제주 성산일출봉</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Korean Vocabulary 100-Day Challenge — Book 2 -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-vocab2.jpg" alt="Korean Vocabulary 100-Day Challenge — Book 2: Intermediate 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Korean Vocabulary 100-Day Challenge — Book 2</h3>
+          <p class="subtitle">Intermediate · 700 Essential Korean Words</p>
+          <p class="subtitle-ko">하루 7단어, 100일 완성 — 중급 한국어 단어 700</p>
+          <p class="desc">The second 100-day vocabulary challenge: 7 new Korean words a day for 100 days (700 words across 10 themes), with 10 review quizzes, an answer key, a progress tracker, a certificate and 100 free native audio tracks via QR codes.</p>
+          <ul class="facts"><li>126 pages · 8.5 × 11 in</li><li>100 free audio tracks · QR</li><li>Cover · 부산 해동용궁사</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Korean Vocabulary 100-Day Challenge — Book 3 -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-vocab3.jpg" alt="Korean Vocabulary 100-Day Challenge — Book 3: Advanced 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Korean Vocabulary 100-Day Challenge — Book 3</h3>
+          <p class="subtitle">Advanced · 1,000 Mastery Words</p>
+          <p class="subtitle-ko">하루 10단어, 100일 완성 — 고급 한국어 단어 1,000</p>
+          <p class="desc">The advanced 100-day vocabulary challenge: 10 new Korean words a day for 100 days (1,000 words across 10 themes), with 10 review quizzes, an answer key, a progress tracker, a certificate and 100 free native audio tracks via QR codes.</p>
+          <ul class="facts"><li>126 pages · 8.5 × 11 in</li><li>100 free audio tracks · QR</li><li>Cover · 설악산 울산바위</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Korean Vocabulary 300-Day Complete Challenge (3-in-1) -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-vocab-complete.jpg" alt="Korean Vocabulary 300-Day Complete Challenge (3-in-1) 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Korean Vocabulary 300-Day Complete Challenge (3-in-1)</h3>
+          <p class="subtitle">3-in-1 Master Edition · 2,200 Essential to Mastery Words</p>
+          <p class="subtitle-ko">초급·중급·고급 3권을 한 권에 — 2,200단어 300일 완성 합본</p>
+          <p class="desc">All three 100-Day Challenge books in one 382-page volume — 2,200 words from beginner to advanced (500 + 700 + 1,000), 30 review quizzes, a full answer key, certificates and 300 free native audio tracks via QR codes.</p>
+          <ul class="facts"><li>382 pages · 8.5 × 11 in</li><li>300 free audio tracks · QR</li><li>Cover · 일월오봉도</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Easy Hangul Complete 5-in-1 Edition -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-complete-5in1.jpg" alt="Easy Hangul Complete 5-in-1 Edition 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Easy Hangul Complete 5-in-1 Edition</h3>
+          <p class="subtitle">Hangul Alphabet, Phrases, Food, Sentences &amp; K-Culture</p>
+          <p class="subtitle-ko">Easy Hangul 1~5권 합본 — 알파벳·회화·음식·문장·K-컬처 360쪽</p>
+          <p class="desc">The complete Easy Hangul series in one 360-page volume — Books 1–5 (alphabet, everyday &amp; travel phrases, food &amp; cafés, sentence building, K-drama &amp; K-pop), with every chapter practice page and free audio QR from all five books.</p>
+          <ul class="facts"><li>360 pages · 8.5 × 11 in</li><li>5 books in 1</li><li>Cover · 세종대왕</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · My First Hangul Adventure -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-kids1.jpg" alt="My First Hangul Adventure: Big Tracing &amp; Coloring Workbook for Kids Ages 4–7 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>My First Hangul Adventure</h3>
+          <p class="subtitle">Big Tracing &amp; Coloring Workbook for Kids Ages 4–7</p>
+          <p class="subtitle-ko">4~7세 어린이를 위한 큰 따라쓰기·색칠 한글 워크북 — 아기 호랑이 토리와 함께</p>
+          <p class="desc">A gentle first Hangul workbook for ages 4–7 with Tori the Little Tiger — 14 consonants and 10 vowels with stroke order, tracing and coloring pages, 10 first words, games, a star chart, a certificate and a full syllable chart, plus 34 free audio tracks via QR codes.</p>
+          <ul class="facts"><li>92 pages · 8.5 × 11 in</li><li>Ages 4–7</li><li>34 free audio tracks · QR</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Hangul Explorer Workbook for Kids -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-kids2.jpg" alt="Hangul Explorer Workbook for Kids (Ages 7–11) 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Hangul Explorer Workbook for Kids</h3>
+          <p class="subtitle">Syllable Building, Puzzles &amp; Korean Culture (Ages 7–11)</p>
+          <p class="subtitle-ko">7~11세 어린이를 위한 음절 퍼즐·한국 문화 탐험 워크북 — 남산서울타워</p>
+          <p class="desc">A 90-page explorer workbook for ages 7–11: syllable building, 10 units of Korean culture words (food, Taekwondo, school, K-pop), mazes, word searches, matching games and quizzes, with an explorer's journal, a certificate and free audio via QR codes.</p>
+          <ul class="facts"><li>90 pages · 8.5 × 11 in</li><li>Ages 7–11</li><li>10 audio tracks · QR</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Hangul for Teens -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-teen.jpg" alt="Hangul for Teens (Ages 12–18) 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Hangul for Teens</h3>
+          <p class="subtitle">K-Pop, Seoul Street Slang &amp; Aesthetic Study Workbook (Ages 12–18)</p>
+          <p class="subtitle-ko">12~18세 청소년을 위한 K-Pop·홍대 거리·스터디그램 올인원</p>
+          <p class="desc">A 96-page all-in-one workbook for ages 12–18: Hangul in 3 days, handwriting and studygram pages, K-talk DM &amp; SNS slang, Seoul life (24-hour store, café, Hongdae, concert, metro), a 399-syllable chart, answer key and certificate — with 156 free audio tracks via QR codes.</p>
+          <ul class="facts"><li>96 pages · 8.5 × 11 in</li><li>Ages 12–18</li><li>156 free audio tracks · QR</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Large Print Easy Hangul for Seniors -->
+      <article class="book book-row" data-lang="en">
+        <div class="thumb">
+          <img src="assets/soon-senior.jpg" alt="Large Print Easy Hangul for Seniors 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3>Large Print Easy Hangul for Seniors</h3>
+          <p class="subtitle">Clear, Gentle &amp; Enjoyable Korean Alphabet, Everyday Phrases &amp; K-Drama Expressions</p>
+          <p class="subtitle-ko">60대 이상을 위한 큰 글씨 한글 — 느린 원어민 오디오 188트랙</p>
+          <p class="desc">A 100-page large-print workbook for readers 60+ — 28–52 pt Korean and 14–17 pt English, the full 399-syllable chart, brain-friendly puzzles, family and K-drama expressions, restaurant and travel phrases, with 188 slow native audio tracks (0.75×–1.0×) via QR codes.</p>
+          <ul class="facts"><li>100 pages · 8.5 × 11 in</li><li>Large print · 60+</li><li>188 free audio tracks · QR</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Солонгос үгийн 100 өдрийн сорил · 1-р дэвтэр -->
+      <article class="book book-row" data-lang="mn">
+        <div class="thumb">
+          <img src="assets/soon-mn-vocab1.jpg" alt="Солонгос үгийн 100 өдрийн сорил · 1-р дэвтэр (Mongolian Edition) 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3 lang="mn">Солонгос үгийн 100 өдрийн сорил · 1-р дэвтэр</h3>
+          <p class="subtitle" lang="mn">Анхан шат · 500 үндсэн үг</p>
+          <p class="subtitle-ko">몽골어판 한글 단어 100일 챌린지 1권 — 초급 500단어</p>
+          <p class="desc">A 100-day Korean vocabulary challenge written in Mongolian: 5 words a day for 100 days (500 words across 10 themes), 10 review quizzes, an answer key, a progress tracker, a certificate and 100 free native audio tracks via QR codes — Seongsan Ilchulbong on the cover.</p>
+          <ul class="facts"><li>128 pages · 8.5 × 11 in</li><li>100 free audio tracks · QR</li><li>Cover · 제주 성산일출봉</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Солонгос үгийн 100 өдрийн сорил · 2-р дэвтэр -->
+      <article class="book book-row" data-lang="mn">
+        <div class="thumb">
+          <img src="assets/soon-mn-vocab2.jpg" alt="Солонгос үгийн 100 өдрийн сорил · 2-р дэвтэр (Mongolian Edition) 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3 lang="mn">Солонгос үгийн 100 өдрийн сорил · 2-р дэвтэр</h3>
+          <p class="subtitle" lang="mn">Дунд шат · 700 үг</p>
+          <p class="subtitle-ko">몽골어판 한글 단어 100일 챌린지 2권 — 중급 700단어</p>
+          <p class="desc">The second 100-day Korean vocabulary challenge written in Mongolian: 7 words a day for 100 days (700 words across 10 themes), 10 review quizzes, an answer key, a progress tracker, a certificate and 100 free native audio tracks via QR codes — Haedong Yonggungsa on the cover.</p>
+          <ul class="facts"><li>128 pages · 8.5 × 11 in</li><li>100 free audio tracks · QR</li><li>Cover · 부산 해동용궁사</li></ul>
+        </div>
+      </article>
+
+      <!-- Coming Soon · Солонгос үгийн 100 өдрийн сорил · 3-р дэвтэр -->
+      <article class="book book-row" data-lang="mn">
+        <div class="thumb">
+          <img src="assets/soon-mn-vocab3.jpg" alt="Солонгос үгийн 100 өдрийн сорил · 3-р дэвтэр (Mongolian Edition) 표지" width="720" height="932" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="badge badge-soon">Coming Soon</span>
+          <h3 lang="mn">Солонгос үгийн 100 өдрийн сорил · 3-р дэвтэр</h3>
+          <p class="subtitle" lang="mn">Дээд шат · 1,000 үг</p>
+          <p class="subtitle-ko">몽골어판 한글 단어 100일 챌린지 3권 — 고급 1,000단어</p>
+          <p class="desc">The advanced 100-day Korean vocabulary challenge written in Mongolian: 10 words a day for 100 days (1,000 words across 10 themes), 10 review quizzes, an answer key, a progress tracker, a certificate and 100 free native audio tracks via QR codes — Ulsanbawi on the cover.</p>
+          <ul class="facts"><li>128 pages · 8.5 × 11 in</li><li>100 free audio tracks · QR</li><li>Cover · 설악산 울산바위</li></ul>
         </div>
       </article>
 
