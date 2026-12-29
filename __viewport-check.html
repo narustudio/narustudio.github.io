@@ -20,24 +20,34 @@
   f.style.width = w + 'px';
   f.style.height = h + 'px';
   document.getElementById('label').textContent = 'Naru Studio · ' + w + 'px viewport' + (q.get('lang') ? ' · tab: ' + q.get('lang') : '');
-  f.src = '/index.html?v=vpcheck';
-  f.addEventListener('load', function () {
-    var d = f.contentDocument, win = f.contentWindow;
+  f.src = '/index.html?v=vpcheck3';
+  var started = false;
+  var poll = setInterval(function () {
+    if (started) return;
+    var d = f.contentDocument;
+    if (!d || d.URL.indexOf('index.html') < 0 || !d.querySelector('.lang-tab')) return;
+    started = true;
+    clearInterval(poll);
+    var win = f.contentWindow;
+    // emulate mobile overlay scrollbars so the layout viewport equals the frame width
+    d.documentElement.style.scrollbarWidth = 'none';
+    var lang = q.get('lang');
+    if (lang) {
+      d.querySelectorAll('[data-lang-tabs]').forEach(function (bar) {
+        var btn = bar.querySelector('.lang-tab[data-lang="' + lang + '"]');
+        if (btn) btn.click();
+      });
+    }
     setTimeout(function () {
-      var lang = q.get('lang');
-      if (lang) {
-        d.querySelectorAll('[data-lang-tabs]').forEach(function (bar) {
-          var btn = bar.querySelector('.lang-tab[data-lang="' + lang + '"]');
-          if (btn) btn.click();
-        });
-      }
       var target = q.get('to');
       if (target) {
         var el = d.getElementById(target);
         if (el) win.scrollTo(0, el.getBoundingClientRect().top + win.scrollY - +(q.get('offset') || 10));
       }
-    }, 150);
-  });
+      window.__ready = true;
+      document.title = 'ready ' + w + ' ' + (lang || 'all') + ' scrollY=' + Math.round(win.scrollY);
+    }, 400);
+  }, 100);
 </script>
 </body>
 </html>
