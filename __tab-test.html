@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Naru tab test (temporary)</title>
+<style>html,body{margin:0;background:#fff;font:12px/1.45 monospace}#out{white-space:pre-wrap;padding:10px}iframe{border:0;width:390px;height:200px}</style>
+</head>
+<body>
+<pre id="out">running…</pre>
+<iframe id="f" src="/index.html?v=tabtest"></iframe>
+<script>
+  var f = document.getElementById('f');
+  var out = document.getElementById('out');
+  var started = false;
+  var poll = setInterval(function () {
+    var d = f.contentDocument;
+    if (!d || d.URL.indexOf('index.html') < 0 || !d.querySelector('.lang-tab')) return;
+    if (started) return;
+    started = true;
+    clearInterval(poll);
+    setTimeout(run, 300);
+  }, 100);
+
+  function run() {
+    var d = f.contentDocument, w = f.contentWindow;
+    var meta = {innerWidth: w.innerWidth, docScrollWidth: d.documentElement.scrollWidth, bodyScrollWidth: d.body.scrollWidth};
+    var res = [];
+    d.querySelectorAll('[data-lang-tabs]').forEach(function (bar) {
+      var panel = d.getElementById(bar.dataset.langTabs);
+      var tabs = Array.prototype.slice.call(bar.querySelectorAll('.lang-tab'));
+      var r = {bar: bar.dataset.langTabs, tabs: tabs.map(function (t) { return t.dataset.lang; }), results: {}};
+      tabs.forEach(function (t) {
+        t.click();
+        var cards = Array.prototype.slice.call(panel.querySelectorAll('[data-lang]'));
+        var shown = cards.filter(function (c) { return !c.hidden; }).length;
+        var empty = panel.querySelector('.lang-empty');
+        var selected = tabs.filter(function (x) { return x.getAttribute('aria-selected') === 'true'; }).map(function (x) { return x.dataset.lang; });
+        r.results[t.dataset.lang] = {
+          shown: shown,
+          selected: selected.join(','),
+          panelLabel: panel.getAttribute('aria-labelledby'),
+          emptyHidden: empty.hidden,
+          empty: empty.hidden ? '' : empty.innerText.replace(/\s*\n\s*/g, ' | ')
+        };
+      });
+      tabs[0].click();
+      var allCards = Array.prototype.slice.call(panel.querySelectorAll('[data-lang]'));
+      r.afterRestore = {
+        shown: allCards.filter(function (c) { return !c.hidden; }).length,
+        selected: tabs.filter(function (x) { return x.getAttribute('aria-selected') === 'true'; }).map(function (x) { return x.dataset.lang; }).join(','),
+        emptyHidden: panel.querySelector('.lang-empty').hidden
+      };
+      res.push(r);
+    });
+    out.textContent = JSON.stringify({meta: meta, bars: res});
+    document.title = 'done';
+  }
+</script>
+</body>
+</html>
