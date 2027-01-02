@@ -1,0 +1,32 @@
+{
+  "name": "Naru Studio — Learn Korean",
+  "short_name": "Naru Studio",
+  "description": "Multilingual Hangul workbooks, free native audio, and Korean learning resources by Naru Studio (나루컴퍼니).",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6EFE0",
+  "theme_color": "#162B49",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
